@@ -62,6 +62,8 @@ React 19 + TypeScript + Tailwind CSS 기반으로, 실제 백엔드 연동 전 U
 - 마감일 / 우선순위 / 생성일 / 제목 기준 오름·내림차순 정렬
 - 새 태스크 추가 다이얼로그
 
+<img src="docs/06-filter.jpg" alt="상태 필터" width="480">
+
 ---
 
 ## 디자인 방향 — *Structured Clarity*
