@@ -1,13 +1,46 @@
-# ✅ TMS — Task Management System (Prototype)
+# TMS — Task Management System (Prototype)
 
 > **"팀의 모든 업무를 한눈에. 복잡함 없이, 빠짐없이."**
 
 팀 단위 업무를 **칸반 보드 · 테이블 · 타임라인(간트) · 대시보드** 네 가지 뷰로 관리하는 업무관리 시스템 프로토타입입니다.
 React 19 + TypeScript + Tailwind CSS 기반으로, 실제 백엔드 연동 전 UI/UX와 업무 흐름을 검증하기 위해 만들었습니다.
 
+![대시보드](docs/01-dashboard.jpg)
+
 ---
 
-## ✨ 주요 기능
+## 화면
+
+같은 업무 데이터를 목적에 맞게 네 가지 방식으로 보여줍니다.
+
+### 대시보드: 팀 전체 현황을 한눈에
+전체·완료·진행중·기한 초과·마감 임박·긴급 태스크 수와 상태별, 팀원별, 우선순위별 분포를 보여줍니다.
+
+### 칸반 보드: 지금 무엇이 어디에 있는지
+상태별 컬럼에 카드를 놓고, 카드를 끌어 옮기면 상태가 바로 바뀝니다. 카드마다 우선순위, 태그, 서브태스크 진행률, 마감일이 보입니다.
+
+![칸반 보드](docs/02-kanban.jpg)
+
+### 테이블: 많은 업무를 빠르게 훑고 정렬
+상태, 우선순위, 담당자, 마감일, 진행률을 한 줄에 모아 보고 컬럼을 눌러 정렬합니다.
+
+![테이블](docs/03-table.jpg)
+
+### 타임라인: 일정과 선후 관계
+날짜 축 위에 업무 기간을 막대로 그리고, 진행률을 함께 표시합니다.
+
+![타임라인](docs/04-timeline.jpg)
+
+### 업무 상세: 한 업무의 모든 기록
+카드를 누르면 오른쪽에서 상세 패널이 열립니다. 담당자와 기간, 진행률, 서브태스크, 댓글, 변경 이력을 한곳에서 확인합니다.
+
+![업무 상세](docs/05-task-drawer.jpg)
+
+> 화면의 업무와 사람 이름은 모두 샘플 데이터입니다.
+
+---
+
+## 주요 기능
 
 ### 4가지 뷰
 | 뷰 | 설명 |
@@ -31,7 +64,7 @@ React 19 + TypeScript + Tailwind CSS 기반으로, 실제 백엔드 연동 전 U
 
 ---
 
-## 🎨 디자인 방향 — *Structured Clarity*
+## 디자인 방향 — *Structured Clarity*
 
 Swiss International Style + 모던 SaaS 생산성 도구의 결합을 목표로 했습니다. (상세 기획: [`ideas.md`](./ideas.md))
 
@@ -50,7 +83,7 @@ Swiss International Style + 모던 SaaS 생산성 도구의 결합을 목표로 
 
 ---
 
-## 🧱 데이터 모델
+## 데이터 모델
 
 ```ts
 type TaskStatus   = "TODO" | "IN_PROGRESS" | "REVIEW" | "DONE" | "HOLD";
@@ -79,7 +112,7 @@ interface Task {
 
 ---
 
-## 🏗️ 프로젝트 구조
+## 프로젝트 구조
 
 ```
 tms-prototype/
@@ -107,7 +140,7 @@ tms-prototype/
 
 ---
 
-## 🚀 실행 방법
+## 실행 방법
 
 > 패키지 매니저: **pnpm** · Node.js 18+ 권장
 
@@ -122,7 +155,7 @@ pnpm start     # 프로덕션 서버 실행 (기본 포트 3000, PORT 환경변�
 
 ---
 
-## 🛠️ 기술 스택
+## 기술 스택
 
 - **Frontend**: React 19, TypeScript, Vite, Tailwind CSS
 - **UI**: shadcn/ui (Radix UI), lucide-react, framer-motion, Recharts
